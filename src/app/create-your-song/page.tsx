@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { useRouter, useSearchParams } from "next/navigation";
 
-export default function CreateSongPage() {
+function CreateSongContent() {
   const { language } = useLanguage();
   const hi = language === "hi";
   const router = useRouter();
@@ -297,5 +297,12 @@ export default function CreateSongPage() {
         </div>
       </section>
     </>
+  );
+}
+export default function CreateSongPage() {
+  return (
+    <Suspense fallback={<div>Loading...</div>}>
+      <CreateSongContent />
+    </Suspense>
   );
 }
