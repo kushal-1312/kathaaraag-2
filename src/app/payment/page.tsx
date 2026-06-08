@@ -1,9 +1,9 @@
 "use client";
 
+import { Suspense, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useState } from "react";
 
-export default function PaymentPage() {
+function PaymentContent() {
   const router = useRouter();
 
   const searchParams = useSearchParams();
@@ -94,5 +94,13 @@ export default function PaymentPage() {
         I Have Paid
       </button>
     </div>
+  );
+}
+
+export default function PaymentPage() {
+  return (
+    <Suspense fallback={<div>Loading...</div>}>
+      <PaymentContent />
+    </Suspense>
   );
 }
