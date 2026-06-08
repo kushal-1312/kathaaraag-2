@@ -1,0 +1,219 @@
+KathaaRaag Future Roadmap
+Current Status
+Customer Flow
+
+Completed:
+
+Homepage
+→ Pricing
+→ Package Selection
+→ Create Song Form
+→ Payment
+→ UTR Submission
+→ Payment Success
+
+Admin Flow
+
+Completed:
+
+Payment Submitted
+→ Payment Verified
+→ In Production
+→ Delivered
+
+Admin Dashboard Features Completed
+Orders Table
+Verify Payment
+Start Production
+Mark Delivered
+Search Orders
+Status Filter
+WhatsApp Button
+Order Detail View
+Revenue Statistics
+Total Orders Statistics
+Payment Submitted Statistics
+In Production Statistics
+Delivered Statistics
+CSV Export
+Priority 1 (Build Next)
+1. Customer Order Tracking Portal
+
+Customer enters:
+
+Phone Number
+
+or
+
+Order ID
+
+Customer can see:
+
+Payment Submitted
+Payment Verified
+In Production
+Delivered
+
+Purpose:
+
+Reduce WhatsApp support requests.
+
+2. File Upload & Delivery System
+
+Admin uploads:
+
+MP3
+WAV
+Lyrics PDF
+
+Customer can:
+
+Download files directly
+
+Purpose:
+
+Professional delivery workflow.
+
+3. Email Notifications
+
+Automatic email when:
+
+Payment Verified
+In Production
+Delivered
+
+Example:
+
+Your order is now In Production.
+
+4. Dashboard Charts
+
+Show:
+
+Revenue by Month
+Orders by Package
+Order Growth
+
+Purpose:
+
+Business analytics.
+
+5. Coupon System
+
+Examples:
+
+BIRTHDAY10
+JAIN15
+WEDDING20
+
+Purpose:
+
+Marketing campaigns.
+
+Priority 2
+6. WhatsApp Automation
+
+Automatically notify customer when status changes:
+
+Payment Verified
+In Production
+Delivered
+7. Referral System
+
+Customer refers a friend.
+
+Example:
+
+Friend purchases
+→ Referrer receives credit.
+
+8. Lead Capture
+
+Store incomplete form submissions:
+
+Name
+Phone
+Package
+
+Purpose:
+
+Sales follow-up.
+
+Priority 3
+9. Production Notes
+
+Admin can save:
+
+Pronunciation notes
+Customer requests
+Revision notes
+10. Assign Producer
+
+Assign orders to:
+
+Kamalesh
+Singer A
+Singer B
+
+Purpose:
+
+Team management.
+
+11. Internal Comments
+
+Private admin-only notes.
+
+Priority 4
+12. Advanced Analytics
+
+Show:
+
+Top Selling Package
+Average Order Value
+Monthly Revenue
+Repeat Customers
+13. Dashboard Charts
+
+Visual graphs for:
+
+Revenue
+Orders
+Package popularity
+Priority 5
+14. Mobile-Friendly Admin Dashboard
+
+Improve admin usability on phones.
+
+15. Status Badges
+
+Replace text statuses with colored badges:
+
+🟡 Payment Submitted
+
+🟢 Payment Verified
+
+🔵 In Production
+
+🟣 Delivered
+
+Samples System
+
+Current Issue:
+
+Sample upload currently returns:
+
+"Sample storage is not configured"
+
+Need to complete Supabase Storage setup and upload audio samples.
+
+Recommended Build Order
+Customer Order Tracking Portal
+File Upload & Delivery System
+Email Notifications
+Dashboard Charts
+Coupons
+WhatsApp Automation
+Referral System
+Production Notes
+Producer Assignment
+Advanced Analytics
